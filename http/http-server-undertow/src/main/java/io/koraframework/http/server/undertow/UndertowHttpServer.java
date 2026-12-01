@@ -108,7 +108,6 @@ public class UndertowHttpServer implements HttpServer, ReadinessProbe {
             .setDirectBuffers(true)
             .setSocketOption(Options.USE_DIRECT_BUFFERS, true)
             .setServerOption(UndertowOptions.ALLOW_UNKNOWN_PROTOCOLS, true)
-            .setIoThreads(undertowConfig.get().ioThreads())
             .setSocketOption(Options.READ_TIMEOUT, ((int) config.socketReadTimeout().toMillis()))
             .setSocketOption(Options.WRITE_TIMEOUT, ((int) config.socketWriteTimeout().toMillis()))
             .setSocketOption(Options.KEEP_ALIVE, config.socketKeepAliveEnabled())
